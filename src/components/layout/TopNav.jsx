@@ -17,11 +17,14 @@ const Navbar = () => {
 
         {/* ... (Links remain the same) ... */}
         <div className={styles.desktopLinks}>
-          <NavLink to="/equipment" className={({ isActive }) => (isActive ? styles.activeLink : "")}>
-            Equipment
+          <NavLink to="/Home" className={({ isActive }) => (isActive ? styles.activeLink : "")}>
+            Home
           </NavLink>
           <NavLink to="/about" className={({ isActive }) => (isActive ? styles.activeLink : "")}>
             About
+          </NavLink>
+          <NavLink to="/equipment" className={({ isActive }) => (isActive ? styles.activeLink : "")}>
+            Menu
           </NavLink>
           <NavLink to="/contact" className={({ isActive }) => (isActive ? styles.activeLink : "")}>
             Contact

@@ -106,7 +106,7 @@ const Home = () => {
       </section>
 
       {/* 5. TESTIMONIALS */}
-      <section className={styles.testimonialSection}>
+      {/* <section className={styles.testimonialSection}>
         <div className="container">
           <h2 className={styles.centerTitle}>Trusted by the best.</h2>
           <div className={styles.testiGrid}>
@@ -125,14 +125,14 @@ const Home = () => {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* 6. TRENDING PRODUCTS */}
       <section className={styles.section}>
         <div className="container">
           <div className={styles.header}>
-            <h2>Rent Directly</h2>
-            <a href="#" className={styles.link}>
+            <h2>Trending</h2>
+            <a href="/Equipment" className={styles.link}>
               View Full Catalog <ArrowRight size={16} />
             </a>
           </div>

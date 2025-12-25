@@ -6,6 +6,7 @@ import ProductDetail from "./pages/ProductDetail";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
 import Cart from "./pages/Cart"; // Import Cart
+import Admin from "./pages/Admin";
 
 function App() {
   const location = useLocation();
@@ -23,6 +24,7 @@ function App() {
       <Route path="/contact" element={<Contact />} />
       <Route path="/cart" element={<Cart />} /> {/* NEW ROUTE */}
       <Route path="*" element={<Home />} />
+      <Route path="/admin" element={<Admin />} />
     </Routes>
   );
 }
