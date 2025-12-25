@@ -1,0 +1,64 @@
+/* src/components/layout/Footer.module.css */
+.footer {
+  padding-top: 100px;
+  background: white;
+  border-top: 1px solid var(--border-color);
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 60px;
+  padding-bottom: 80px;
+}
+
+.brandCol h3 {
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+  letter-spacing: -0.03em;
+}
+
+.brandCol p {
+  color: var(--text-muted);
+  max-width: 300px;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.linksCol h4 {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #a1a1aa;
+  margin-bottom: 24px;
+  font-weight: 600;
+}
+
+.linksCol a,
+.linksCol p {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--text-main);
+  font-size: 0.95rem;
+  transition: color 0.2s;
+}
+
+.linksCol a:hover {
+  color: var(--accent-color);
+}
+
+.bottom {
+  padding-top: 32px;
+  padding-bottom: 32px;
+  border-top: 1px solid #f4f4f5;
+  color: #a1a1aa;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
