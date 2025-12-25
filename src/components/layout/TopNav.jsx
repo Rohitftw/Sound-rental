@@ -1,21 +1,21 @@
-// src/components/layout/Navbar.jsx
 import React, { useState } from "react";
 import { NavLink } from "react-router-dom";
 import { ShoppingBag, Menu, X } from "lucide-react";
+import { useCart } from "../../context/CartContext"; // Import hook
 import styles from "./Navbar.module.css";
 
 const Navbar = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const { totalItems } = useCart(); // Get the count
 
   return (
     <nav className={styles.navbar}>
       <div className={`container ${styles.navContainer}`}>
-        {/* 1. Logo */}
         <div className={styles.logo}>
           <NavLink to="/">SoundBox.</NavLink>
         </div>
 
-        {/* 2. Desktop Links (Centered) */}
+        {/* ... (Links remain the same) ... */}
         <div className={styles.desktopLinks}>
           <NavLink to="/equipment" className={({ isActive }) => (isActive ? styles.activeLink : "")}>
             Equipment
@@ -28,17 +28,12 @@ const Navbar = () => {
           </NavLink>
         </div>
 
-        {/* 3. Actions (Right) */}
         <div className={styles.actions}>
-          <button className={styles.cartBtn} aria-label="Cart">
+          <NavLink to="/cart" className={styles.cartBtn}>
             <ShoppingBag strokeWidth={1.5} size={22} />
-            <span className={styles.badge}>0</span>
-          </button>
-
-          {/* Mobile Hamburger Only */}
-          <button className={styles.mobileToggle} onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}>
-            {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
-          </button>
+            {totalItems > 0 && <span className={styles.badge}>{totalItems}</span>}
+          </NavLink>
+          {/* ... Mobile Toggle ... */}
         </div>
       </div>
     </nav>

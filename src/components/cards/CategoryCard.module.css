@@ -1,41 +1,37 @@
 .card {
-  background: var(--color-surface);
+  background: var(--bg-surface);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: var(--radius-md);
   padding: 24px;
-  border-radius: var(--radius-lg);
-  cursor: pointer;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  height: 160px;
-  transition: background 0.3s;
-}
-
-.card:hover {
-  background: #ebebeb;
-}
-
-.iconWrapper {
-  color: var(--color-text-main);
-}
-
-.content {
-  display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
-}
-
-.content h3 {
-  font-size: 1.1rem;
-  font-weight: 600;
-}
-
-.arrow {
-  opacity: 0;
-  transform: translateX(-10px);
+  gap: 16px;
+  text-align: center;
+  height: 140px;
   transition: all 0.3s ease;
 }
 
-.card:hover .arrow {
-  opacity: 1;
-  transform: translateX(0);
+.card:hover {
+  border-color: var(--accent);
+  background: rgba(59, 130, 246, 0.05);
 }
+
+.iconBox {
+  color: var(--text-secondary);
+  transition: color 0.3s;
+}
+
+.card:hover .iconBox {
+  color: var(--accent);
+}
+
+.name {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.arrow {
+  display: none;
+} /* Hide arrow for cleaner look */
